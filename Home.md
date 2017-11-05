@@ -7,3 +7,4 @@ It allows to explore pandas data frames.
 Pandas is an open source Python library providing high-performance data structures and data analysis tools. 
 
 It uses the graphical possibilities of Matplotlib and Seaborn.
+![pydex.png](https://github.com/luc-vdp/pydex/blob/master/pydex.png)
